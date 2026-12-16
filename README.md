@@ -72,3 +72,9 @@ This project demonstrates practical Excel skills in sales reporting, data analys
 
 ---
 Created as a Data Analytics Portfolio Project.
+
+## Author
+
+**Vansh Choudhary**
+
+GitHub: [@vanshchoudharyy-01](https://github.com/vanshchoudharyy-01)
